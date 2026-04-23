@@ -1,1 +1,0 @@
-Simple Stock Screener pulling data from Trading View
